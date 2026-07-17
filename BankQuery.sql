@@ -1,7 +1,5 @@
 create database bankmanagementsystem;
 
-drop database bankmanagementsystem;
-
 show databases;
 
 use bankmanagementsystem;

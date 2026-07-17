@@ -5,7 +5,7 @@ import java.sql.*;
 public class Conn {
     private static final String URL = "jdbc:mysql://localhost:3306/bankmanagementsystem";
     private static final String USER = "root";
-    private static final String PASSWORD = "2554058";
+    private static final String PASSWORD = "sql@pranav";
 
     public Connection c;
     public Statement s;

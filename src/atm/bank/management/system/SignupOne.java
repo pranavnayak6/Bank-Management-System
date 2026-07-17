@@ -187,7 +187,7 @@ public class SignupOne extends JFrame implements ActionListener {
             }
 
             Conn c = new Conn();
-            String query = "INSERT INTO signup (formno, name, father_name, dob, gender, email, marital_status, address, city, pincode, state) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)";
+            String query = "INSERT INTO signup (formno, name, fname, dob, gender, email, marital_status, address, city, pincode, state) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)";
             PreparedStatement pstmt = c.c.prepareStatement(query);
             pstmt.setString(1, formno);
             pstmt.setString(2, name);
